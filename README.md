@@ -30,7 +30,7 @@ The desktop layout follows the supplied 1440px Figma frame with original exporte
 
 ## Hosting
 
-Configure the host to serve `index.html` for unknown paths so direct visits and refreshes on `/work/:slug` work. Vite handles this during development and preview.
+The root `vercel.json` rewrites `/work/:path*` to `/index.html`, so case-study links, direct visits and refreshes load the React app. Commit and deploy this configuration with the source; an existing deployment must be redeployed to pick it up. Static assets and resume downloads keep their original routes. For other hosts, configure the equivalent SPA fallback. Vite handles this during development and preview.
 
 ## Verification
 

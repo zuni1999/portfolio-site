@@ -1,0 +1,20 @@
+/* The reference's independent layers change target every second (spring,
+   duration 1s, bounce .1); the illustration canvas retains our section spacing. */
+.service-illustration { position: relative; width: 150px; height: 120px; }
+.service-illustration > span, .service-illustration > img { position: absolute; display: block; }
+.service-illustration > span { background: white; }
+.service-illustration .service-orbit { width: 41px; height: 41px; border-radius: 50%; background: #f1f2f4; left: 24.5px; top: 28.5px; z-index: 2; }
+.service-illustration .service-center { width: 4px; height: 4px; border-radius: 50%; background: #545467; left: 43px; top: 47px; z-index: 3; }
+.design-base { width: 65px; height: 65px; left: 12.5px; top: 16.5px; border-radius: 16px; box-shadow: 0 0 12px #141b332b; }
+.design-satellite--large { left: 1px; top: 49.5px; width: 44px; height: 43px; border-radius: 9px; box-shadow: 0 0 17px #1921401c; --move-x: 47px; }
+.design-satellite--small { left: 64.5px; top: 2.5px; width: 27px; height: 27px; border-radius: 7px; box-shadow: 0 0 12px #18204024; --move-x: -63px; z-index: 1; }
+.design-satellite, .build-bar, .build-crossbar, .enhance-piece--small, .enhance-piece--back { animation: service-move 2s linear(0, .116, .326, .525, .683, .797, .876, .928, .960, .98, 1) infinite; }
+.build-crossbar { width: 82px; height: 21px; left: -1px; top: 37.5px; border-radius: 5px; box-shadow: 0 0 15px #19214026; opacity: .8; --move-y: -10px; }
+.build-bar { width: 19px; height: 69px; border-radius: 6px; box-shadow: 0 0 12px #18204029; }
+.build-bar--left { left: 7.5px; top: 22.5px; --move-y: -20px; }.build-bar--right { left: 51.5px; top: -.5px; --move-y: 9px; }.build-bar--middle { left: 29.5px; top: 12.5px; --move-y: 8px; }
+.service-illustration--1 .service-orbit { left: 18.5px; top: 25.5px; }.service-illustration--1 .service-center { left: 37px; top: 44px; }
+.enhance-piece--main { width: 97px; height: 94px; left: -1.5px; top: 6px; z-index: 1; }
+.enhance-piece--small { left: 31.5px; top: -6.5px; width: 41px; height: 41px; z-index: 3; --move-x: -32px; --move-y: 32px; }
+.enhance-piece--back { left: 16px; top: 52px; width: 58px; height: 54px; --move-x: 28px; --move-y: -18px; }
+.service-illustration--2 .service-orbit { left: 30.5px; top: 30.5px; }.service-illustration--2 .service-center { left: 49px; top: 49px; }
+@keyframes service-move { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(var(--move-x, 0px), var(--move-y, 0px)); } }

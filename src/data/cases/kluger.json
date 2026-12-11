@@ -1,0 +1,3279 @@
+{
+  "slug": "kluger",
+  "title": "Kluger",
+  "sections": [
+    {
+      "tag": "div",
+      "name": "Case header",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "28px",
+        "alignItems": "center",
+        "overflow": "clip",
+        "paddingBottom": "48px",
+        "paddingTop": "56px",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-script)",
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "14px",
+            "color": "var(--color-secondary)",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Case study · Smart home IoT app"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 500,
+            "lineHeight": "0",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "64px",
+            "color": "var(--color-text)",
+            "textAlign": "center",
+            "letterSpacing": "-1.92px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "lineHeight": "1.05",
+                "marginBottom": 0
+              },
+              "children": [
+                "Kluger —"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "lineHeight": "1.05"
+              },
+              "children": [
+                "Smart Home Control App"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Meta",
+          "style": {
+            "overflowWrap": "break-word",
+            "borderColor": "var(--color-border)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
+            "alignContent": "stretch",
+            "display": "flex",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "paddingTop": "20px",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Users",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "USERS"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "Smart-home owners"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Platform",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "PLATFORM"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "iOS, Android & iPad"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Year",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "YEAR"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "2025"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "My role",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "MY ROLE"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "UI/UX Designer"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Hero visual",
+          "style": {
+            "backgroundColor": "#121217",
+            "height": "620px",
+            "overflow": "clip",
+            "position": "relative",
+            "borderRadius": "28px",
+            "flexShrink": 0,
+            "width": "1312px"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Mockup / Tablet",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 28.615px 28.615px #0000002e)",
+                "height": "453.077px",
+                "left": "120px",
+                "borderRadius": "33.385px",
+                "top": "120px",
+                "width": "620px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "424.462px",
+                    "left": "14.31px",
+                    "borderRadius": "21.462px",
+                    "top": "14.31px",
+                    "width": "591.385px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "21.462px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "104.36%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/587a5a175015f22f.png"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 23px 23px #0000002e)",
+                "height": "479.167px",
+                "left": "760px",
+                "borderRadius": "36.417px",
+                "top": "70px",
+                "width": "230px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "463.833px",
+                    "left": "7.67px",
+                    "borderRadius": "29.708px",
+                    "top": "7.67px",
+                    "width": "214.667px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "29.708px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/5ec1c7725dd7431e.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "19.167px",
+                    "left": "80.5px",
+                    "borderRadius": "11.5px",
+                    "top": "17.25px",
+                    "width": "69px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 23px 23px #0000002e)",
+                "height": "479.167px",
+                "left": "1010px",
+                "borderRadius": "36.417px",
+                "top": "130px",
+                "width": "230px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "463.833px",
+                    "left": "7.67px",
+                    "borderRadius": "29.708px",
+                    "top": "7.67px",
+                    "width": "214.667px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "29.708px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/ae91b33eb5660188.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "19.167px",
+                    "left": "80.5px",
+                    "borderRadius": "11.5px",
+                    "top": "17.25px",
+                    "width": "69px"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Overview",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Overview body",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "64px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Left",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "20px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Section title",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "8px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "fontFamily": "var(--font-script)",
+                        "lineHeight": "1.4",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "var(--color-secondary)"
+                      },
+                      "children": [
+                        "The project itself :"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.1",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "48px",
+                        "color": "var(--color-text)",
+                        "letterSpacing": "-0.96px"
+                      },
+                      "children": [
+                        "Project Overview"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Kluger is a smart-home app for controlling lights, curtains, AC, music and other connected devices. I designed the mobile and iPad experience in a premium dark theme, from onboarding to device control, scenes and settings."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Cards",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "16px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Row",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "gap": "16px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "Problem",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Problem"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "Smart-home apps often feel technical: many devices, unclear states and scenes that are hard to set up."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "name": "Goal",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Goal"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "Make the home feel easy to control: quick onboarding, clear rooms and devices, one-tap scenes and simple settings."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Row",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "gap": "16px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "My role",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "My role"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "UI/UX designer: user flows, mobile and iPad UI, device control patterns and the dark-theme components."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "name": "Responsibilities",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Responsibilities"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Onboarding & account setup"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Home with 3 main tabs"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Device control (lights, AC, music, curtains)"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Room & global scenes"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  More settings & preferences"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Process",
+      "style": {
+        "backgroundColor": "var(--color-subtle)",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "How I approached it :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Research & Structure"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 400,
+            "lineHeight": "1.55",
+            "minWidth": "100%",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "19px",
+            "color": "var(--color-secondary)",
+            "width": "min-content"
+          },
+          "children": [
+            "I grouped the app around rooms and scenes, so people think about \"living room\" or \"movie night\" instead of individual devices."
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Pain points"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Pain points",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Too many devices",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "01"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Too many devices"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Long device lists make it hard to find what to control."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Unclear states",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "02"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Unclear states"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Users could not tell if a device was on, off or busy."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Hidden scenes",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "03"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Hidden scenes"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Scenes were buried and hard to create or edit."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "User types"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Users",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Homeowner",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "H"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Homeowner"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Controls the whole home and creates scenes."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Family member",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "F"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Family member"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Uses quick controls and favourite scenes."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Guest",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "G"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Guest"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Gets limited access to selected rooms."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Design process"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Steps",
+          "style": {
+            "alignContent": "flex-start",
+            "display": "flex",
+            "flexWrap": "wrap",
+            "gap": "12px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "User flows"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Room & scene structure"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "3"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Wireframes"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Dark-theme UI"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "#111114",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "5"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "white",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Components & handoff"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Design",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "The clear version :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Final Design"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 400,
+            "lineHeight": "1.55",
+            "minWidth": "100%",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "19px",
+            "color": "var(--color-secondary)",
+            "width": "min-content"
+          },
+          "children": [
+            "A premium dark interface with warm photography, colour-coded controls and large touch targets for quick use around the home."
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Gallery",
+          "style": {
+            "alignContent": "flex-start",
+            "display": "flex",
+            "flexWrap": "wrap",
+            "gap": "40px 24px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Shot / Main screens · 3 tabs",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "1312px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "379px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "1312px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "100.08%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/75e253f9868c1c59.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Main screens · 3 tabs"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Device control UI",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "1312px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "638px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "1312px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/9e748da316c84e37.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Device control UI"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Onboarding screens",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "492px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/409a1b1167b47916.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Onboarding screens"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Room & global scenes",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "492px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/2bf57836bde0f70f.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Room & global scenes"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / More settings UI",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "492px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "136%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/7e3ae435bfacc754.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "More settings UI"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / iPad · smart scenes",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "492px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/587a5a175015f22f.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "iPad · smart scenes"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Featured mobile screens"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Featured mobile screens",
+          "style": {
+            "backgroundColor": "#121217",
+            "height": "560px",
+            "overflow": "clip",
+            "position": "relative",
+            "borderRadius": "28px",
+            "flexShrink": 0,
+            "width": "1312px"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "44px",
+                "borderRadius": "33.25px",
+                "top": "90px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/5ec1c7725dd7431e.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "297px",
+                "borderRadius": "33.25px",
+                "top": "40px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/637a60a4b258c959.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "551px",
+                "borderRadius": "33.25px",
+                "top": "90px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/8f5ca0e18de1ef87.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "805px",
+                "borderRadius": "33.25px",
+                "top": "40px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/ae91b33eb5660188.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "1058px",
+                "borderRadius": "33.25px",
+                "top": "90px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/d81c1c7bc2046af5.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Outcome",
+      "style": {
+        "overflowWrap": "break-word",
+        "backgroundColor": "var(--color-subtle)",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "fontStyle": "normal",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "What it changed :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Takeaways",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Impact",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Impact"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "A calm, premium way to control the home, where rooms and scenes come first and device states are clear at a glance."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "What I learned",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "What I learned"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Designing for dark UI needs careful contrast and state colours, especially for on/off and offline states."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Next steps",
+          "style": {
+            "backgroundColor": "white",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "10px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "padding": "28px",
+            "position": "relative",
+            "borderRadius": "20px",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 600,
+                "lineHeight": "1.3",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "22px",
+                "color": "var(--color-brand)",
+                "letterSpacing": "-0.11px",
+                "whiteSpace": "nowrap"
+              },
+              "children": [
+                "Next steps"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Energy usage insights"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Voice assistant shortcuts"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Usability tests with families"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

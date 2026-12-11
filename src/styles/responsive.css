@@ -1,0 +1,68 @@
+/* Fill desktop viewports while retaining the Figma composition proportions. */
+@media (min-width: 1000px) {
+  .portfolio { width: 1440px; max-width: none; zoom: calc(100vw / 1440px); }
+  .floating-contact { right: 48px; }
+}
+@media (max-width: 999px) {
+  :root { --page-gutter: 32px; }
+  .site-header { height: auto; min-height: 88px; padding: 20px var(--page-gutter); flex-wrap: wrap; gap: 20px; }
+  .site-nav { order: 3; width: 100%; justify-content: center; gap: 32px; }
+  .hero-section { height: auto; display: flex; flex-direction: column; align-items: center; padding: 50px var(--page-gutter) 60px; gap: 30px; }
+  .hero-copy { position: relative; left: auto; top: auto; order: -1; width: 100%; max-width: 630px; }
+  .hero-copy h1 { font-size: clamp(38px, 7vw, 62px); letter-spacing: -.03em; }
+  .hero-art { position: relative; left: auto; top: auto; }
+  .hero-grid { opacity: .8; }
+  .hero-value p { font-size: 16px; }
+  .works-heading { padding: 72px var(--page-gutter) 32px; height: auto; }
+  .project { height: auto; min-height: 0; padding: 50px var(--page-gutter) 0; display: flex; flex-direction: column; overflow: hidden; }
+  .project-info, .project--reverse .project-info { position: relative; inset: auto; width: 100%; max-width: 640px; margin: 0 auto; }
+  .project-artwork { position: relative; inset: auto; order: 2; width: 1440px; height: 700px; transform-origin: left top; zoom: calc((100vw - 64px) / 900px); margin-top: 30px; margin-left: -480px; }
+  .project--reverse .project-artwork { margin-left: -30px; }
+  .project::after { left: var(--page-gutter); right: var(--page-gutter); }
+  .project-info h3 { font-size: 32px; }
+  .project-label { white-space: normal; }
+  .skills-section { padding: 72px var(--page-gutter); gap: 40px; }
+  .skills-body { gap: 48px; }.skill-row { column-gap: 48px; }
+  .service h3, .skill-lists h3 { font-size: 28px; }.service p { font-size: 16px; }
+  .skill-lists li { font-size: 16px; height: auto; min-height: 60px; }
+  .stats { grid-template-columns: repeat(2,1fr); }
+  .other-works { padding: 72px 0; gap: 40px; }
+  .nda-wrap { padding: 0 var(--page-gutter); }.nda-card { padding: 32px; flex-direction: column; align-items: flex-start; }
+  .nda-card h3 { font-size: 28px; }
+  .cv-section { padding: 48px var(--page-gutter) 24px; }.cv-left { gap: 20px; }.cv-left .script { font-size: 13px; }
+  .about-section { padding: 64px var(--page-gutter) 72px; gap: 40px; }
+  .about-body { grid-template-columns: 1fr 345px; gap: 32px; }.about-story { grid-column: 1/-1; padding-top: 0; }.about-intro { max-width: 300px; }
+  .contact-section { padding: 72px var(--page-gutter) 48px; gap: 40px; grid-template-columns: 1fr; }
+  .email-section { padding: 0 var(--page-gutter) 48px; }.email-copy { font-size: clamp(20px, 5.7vw, 56px); letter-spacing: -.04em; }
+  .site-footer { padding: 28px var(--page-gutter) 100px; flex-wrap: wrap; gap: 28px; }.footer-location { text-align: left; }
+  .floating-contact { right: 24px; bottom: 20px; }.availability { display: none; }
+}
+@media (max-width: 600px) {
+  :root { --page-gutter: 24px; }
+  .site-header { padding: 18px 24px; min-height: 78px; gap: 12px; }
+  .brand { font-size: 16px; }.header-email { display: none; }
+  .menu-toggle { display: block; padding: 9px 14px; border-radius: 100px; border: 1px solid var(--color-border); background: white; color: var(--color-text); font-size: 14px; }
+  .site-nav { display: none; padding: 16px 0 4px; gap: 12px; justify-content: space-between; }.site-nav.is-open { display: flex; }
+  .nav-link { font-size: 14px; width: auto; }.nav-link-icons { left: 50%; translate: -50% 0; }.nav-link--skills .nav-link-icons, .nav-link--contact .nav-link-icons { left: 50%; }
+  .hero-section { padding-top: 40px; gap: 10px; }
+  .hero-copy h1 { font-size: clamp(31px, 8.2vw, 49px); }.hero-copy { gap: 20px; }
+  .hero-value { gap: 14px; }.hero-value p { font-size: 14px; }.hero-avatar { flex-shrink: 0; width: 72px; height: 42px; }
+  .hero-art { zoom: calc((100vw - 48px) / 550px); margin-top: 24px; }
+  .hero-actions { gap: 10px; padding-top: 8px; }.hero-actions .button { font-size: 14px; padding: 12px 16px; gap: 8px; }
+  .section-heading h2 { font-size: 38px; }.script { font-size: 12px; }
+  .project { padding-top: 40px; }.project-artwork { zoom: calc((100vw - 48px) / 900px); }
+  .project-info { gap: 16px; }.project-info h3 { font-size: 29px; }.project-description { font-size: 16px; }.project-case { margin-top: 12px; }
+  .project-tags { gap: 6px; }.project-tags li { padding: 6px 9px; font-size: 11px; }
+  .skills-body { gap: 56px; }.skill-row { grid-template-columns: minmax(0, 1fr); }.skill-row > .skill-lists { grid-column: 1; grid-row: 3; margin-top: 16px; }.service h3, .skill-lists h3 { font-size: 30px; }
+  .stats { gap: 12px; }.stats > div { padding: 20px; }.stats dt { font-size: 38px; }.stats dd { font-size: 14px; }
+  .nda-card { padding: 28px 24px; }.nda-card h3 { font-size: 26px; }.nda-card .nda-eyebrow { font-size: 10px; }
+  .work-card { flex-basis: 320px; width: 320px; height: 202.4px; }.work-card > span { top: 164px; }.works-marquee { height: 211px; }.works-track { gap: 20px; animation-name: marquee-mobile; }.marquee-hint { font-size: 10px; }
+  .cv-bar { padding: 0 20px; height: 76px; }.cv-left { gap: 14px; }.cv-left strong { font-size: 28px; }.cv-left .script { max-width: 150px; font-size: 10px; }.cv-download { display: none; }
+  .about-body { grid-template-columns: 1fr; }.about-intro { padding-top: 0; }.about-photos { margin: 0 auto; width: 300px; }.photo { left: 13.5px; }
+  .about-paragraphs { grid-template-columns: 1fr; gap: 20px; font-size: 17px; }.about-story { gap: 32px; }
+  .recent-jobs h3 { font-size: 28px; }.recent-jobs li { grid-template-columns: minmax(0,1fr) 100px; gap: 8px 16px; font-size: 14px; }.recent-jobs strong { grid-column: 1/-1; }.recent-jobs li > span:last-child { text-align: right; }.education { font-size: 12px; line-height: 1.5; }
+  .contact-statement { font-size: 28px; }.contact-heading h2 { font-size: 38px; }.contact-avatar { width: 56px; height: 40px; }
+  .contact-cta { gap: 14px; }.contact-cta .button { padding: 13px 16px; font-size: 14px; }.contact-cta p { font-size: 11px; }.contact-phone { font-size: 14px; }
+  .social-links--contact { gap: 20px; }.social-links--contact a { font-size: 16px; }.site-footer { flex-direction: column; align-items: flex-start; gap: 24px; }.social-links { gap: 24px; }
+}
+@keyframes marquee-mobile { to { transform: translateX(-2720px); } }

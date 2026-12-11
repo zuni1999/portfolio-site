@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon" clip-path="url(#clip0_0_41)">
+<path id="Vector" d="M12 9H1C0.448 9 0 9.448 0 10V21C0 21.552 0.448 22 1 22H12C12.552 22 13 21.552 13 21V10C13 9.448 12.552 9 12 9ZM11 20H2V11H11V20ZM22 18V20C22 21.105 21.105 22 20 22H17C16.448 22 16 21.552 16 21C16 20.448 16.448 20 17 20H20V18C20 17.448 20.448 17 21 17C21.552 17 22 17.448 22 18ZM22 9V13C22 13.552 21.552 14 21 14C20.448 14 20 13.552 20 13V9C20 8.448 20.448 8 21 8C21.552 8 22 8.448 22 9ZM22 2V4C22 4.552 21.552 5 21 5C20.448 5 20 4.552 20 4V2H18C17.448 2 17 1.552 17 1C17 0.448 17.448 0 18 0H20C21.105 0 22 0.895 22 2ZM14 1C14 1.552 13.552 2 13 2H9C8.448 2 8 1.552 8 1C8 0.448 8.448 0 9 0H13C13.552 0 14 0.448 14 1ZM0 5V2C0 0.895 0.895 0 2 0H4C4.552 0 5 0.448 5 1C5 1.552 4.552 2 4 2H2V5C2 5.552 1.552 6 1 6C0.448 6 0 5.552 0 5Z" fill-rule="evenodd" clip-rule="evenodd" fill="#D92159"/>
+</g>
+<defs>
+<clipPath id="clip0_0_41">
+<rect width="22" height="22" fill="white"/>
+</clipPath>
+</defs>
+</svg>

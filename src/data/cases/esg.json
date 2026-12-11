@@ -1,0 +1,3106 @@
+{
+  "slug": "esg",
+  "title": "ESG Tree",
+  "sections": [
+    {
+      "tag": "div",
+      "name": "Case header",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "28px",
+        "alignItems": "center",
+        "overflow": "clip",
+        "paddingBottom": "48px",
+        "paddingTop": "56px",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-script)",
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "14px",
+            "color": "var(--color-secondary)",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Case study · SaaS for investment funds"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 500,
+            "lineHeight": "0",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "64px",
+            "color": "var(--color-text)",
+            "textAlign": "center",
+            "letterSpacing": "-1.92px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "lineHeight": "1.05",
+                "marginBottom": 0
+              },
+              "children": [
+                "ESG Tree —"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "lineHeight": "1.05"
+              },
+              "children": [
+                "ESG Data & Benchmarking Platform"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Meta",
+          "style": {
+            "overflowWrap": "break-word",
+            "borderColor": "var(--color-border)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
+            "alignContent": "stretch",
+            "display": "flex",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "paddingTop": "20px",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Users",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "USERS"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "Fund & portfolio teams"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Platform",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "PLATFORM"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "Web SaaS"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Year",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "YEAR"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "2025"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "My role",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "MY ROLE"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "UI/UX Designer"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Hero visual",
+          "style": {
+            "backgroundColor": "var(--color-subtle)",
+            "height": "620px",
+            "overflow": "clip",
+            "position": "relative",
+            "borderRadius": "28px",
+            "flexShrink": 0,
+            "width": "1312px"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Mockup / Browser",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "white",
+                "borderWidth": "1.139px",
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "height": "535.278px",
+                "left": "250px",
+                "overflow": "clip",
+                "borderRadius": "15.944px",
+                "boxShadow": "0px 27.333px 63.778px 0px #00000024",
+                "top": "60px",
+                "width": "820px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Toolbar",
+                  "style": {
+                    "position": "absolute",
+                    "height": "38.722px",
+                    "left": "-1.14px",
+                    "top": "-1.14px",
+                    "width": "820px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "display": "block",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/6e3714fba4059326.svg"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "496.556px",
+                    "left": "-1.14px",
+                    "top": "37.58px",
+                    "width": "820px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "212.27%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/487655d3362106a4.png"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Screen card",
+              "style": {
+                "position": "absolute",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "height": "238px",
+                "left": "60px",
+                "borderRadius": "14px",
+                "boxShadow": "0px 20px 44px 0px #00000024",
+                "top": "330px",
+                "width": "380px"
+              },
+              "children": [
+                {
+                  "tag": "img",
+                  "name": "",
+                  "style": {
+                    "position": "absolute",
+                    "inset": 0,
+                    "maxWidth": "none",
+                    "objectFit": "cover",
+                    "pointerEvents": "none",
+                    "borderRadius": "14px",
+                    "width": "100%",
+                    "height": "100%"
+                  },
+                  "children": [],
+                  "src": "/assets/83b7edd4d5f8bf7f.png"
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Screen card",
+              "style": {
+                "position": "absolute",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "height": "360px",
+                "left": "1000px",
+                "borderRadius": "14px",
+                "boxShadow": "0px 20px 44px 0px #00000024",
+                "top": "200px",
+                "width": "260px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "",
+                  "style": {
+                    "position": "absolute",
+                    "inset": 0,
+                    "overflow": "hidden",
+                    "pointerEvents": "none",
+                    "borderRadius": "14px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "height": "119.27%",
+                        "left": 0,
+                        "maxWidth": "none",
+                        "top": 0,
+                        "width": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/d389cd3540346955.png"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Overview",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Overview body",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "64px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Left",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "20px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Section title",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "8px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "fontFamily": "var(--font-script)",
+                        "lineHeight": "1.4",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "var(--color-secondary)"
+                      },
+                      "children": [
+                        "The project itself :"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.1",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "48px",
+                        "color": "var(--color-text)",
+                        "letterSpacing": "-0.96px"
+                      },
+                      "children": [
+                        "Project Overview"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "ESG Tree helps investment funds collect, track and compare ESG (environmental, social and governance) data from their portfolio companies. I designed the web platform end to end: data collection, carbon calculation, monitoring, analysis and access management."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Cards",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "16px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Row",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "gap": "16px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "Problem",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Problem"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "ESG reporting lived in spreadsheets and emails. Funds struggled to collect consistent data from many companies and compare results against benchmarks."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "name": "Goal",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Goal"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "One clear platform to collect indicator data, calculate emissions, monitor progress and turn numbers into insights, without needing a data expert."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Row",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "gap": "16px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "My role",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "My role"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "UI/UX designer: flows, information architecture, dashboards, data tables, tooltips and the component library."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "name": "Responsibilities",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Responsibilities"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  User flows for funds & portfolio companies"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Data collection & carbon calculator UX"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Dashboards, scorecards & trend charts"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Benchmarking filters & saved presets"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Access management & user guide"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Process",
+      "style": {
+        "backgroundColor": "var(--color-subtle)",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "How I approached it :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Research & Structure"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 400,
+            "lineHeight": "1.55",
+            "minWidth": "100%",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "19px",
+            "color": "var(--color-secondary)",
+            "width": "min-content"
+          },
+          "children": [
+            "I mapped the full ESG cycle (invite → collect → calculate → monitor → analyse) and designed each step so complex frameworks feel like a simple checklist."
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Pain points"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Pain points",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Messy data collection",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "01"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Messy data collection"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Companies answered different templates in different formats."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Hard calculations",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "02"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Hard calculations"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Scope 1, 2 and 3 emissions were calculated manually."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "No easy comparison",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "03"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "No easy comparison"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Funds could not quickly see who met benchmarks and who did not."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "User types"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Users",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Fund manager",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "F"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Fund manager"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Sets frameworks, invites companies and reviews performance."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Portfolio company",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "P"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Portfolio company"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Adds indicator data, comments and justifications."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Contributor",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "C"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Contributor"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Owns specific indicators and keeps data up to date."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Design process"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Steps",
+          "style": {
+            "alignContent": "flex-start",
+            "display": "flex",
+            "flexWrap": "wrap",
+            "gap": "12px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Research & frameworks"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Information architecture"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "3"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Wireframes & flows"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "UI & data visualisation"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "#111114",
+                "borderWidth": 1,
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "alignContent": "stretch",
+                "display": "flex",
+                "gap": "10px",
+                "alignItems": "center",
+                "overflow": "clip",
+                "paddingLeft": "8px",
+                "paddingRight": "18px",
+                "paddingTop": "8px",
+                "paddingBottom": "8px",
+                "position": "relative",
+                "borderRadius": "100px",
+                "flexShrink": 0
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "28px",
+                    "height": "28px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "5"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "white",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Handoff & QA"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Design",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "The clear version :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Final Design"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 400,
+            "lineHeight": "1.55",
+            "minWidth": "100%",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "19px",
+            "color": "var(--color-secondary)",
+            "width": "min-content"
+          },
+          "children": [
+            "A calm, green-accented interface with clear tables, guided forms and helpful tooltips, so dense ESG data stays readable."
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Gallery",
+          "style": {
+            "alignContent": "flex-start",
+            "display": "flex",
+            "flexWrap": "wrap",
+            "gap": "40px 24px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Shot / Home dashboard with highlights",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "1312px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "760px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "1312px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "221.9%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/487655d3362106a4.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Home dashboard with highlights"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Carbon calculator",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "403px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/83b7edd4d5f8bf7f.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Carbon calculator"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Scope 1 emissions — add new",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "403px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "137.05%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/f8ffdfeb8b2c3ff1.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Scope 1 emissions — add new"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Scorecard",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "403px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "123.62%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/fa3333468d83efe0.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Scorecard"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Benchmarking tools & filters",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "403px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "107.53%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/4236e85299400a34.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Benchmarking tools & filters"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Data collection with comments",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "403px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "110.85%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/9e3239a995f04a4b.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Data collection with comments"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Access management",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "403px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/8d791964f1dfff1b.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Access management"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Trends analysis",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "1312px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "760px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "1312px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "285.08%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/d389cd3540346955.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Trends analysis"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Outcome",
+      "style": {
+        "overflowWrap": "break-word",
+        "backgroundColor": "var(--color-subtle)",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "fontStyle": "normal",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "What it changed :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Takeaways",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Impact",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Impact"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Funds get one place to collect, calculate and compare ESG data, with guided forms that reduce back-and-forth with portfolio companies."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "What I learned",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "What I learned"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "For data-heavy SaaS, good empty states, tooltips and defaults matter as much as the charts themselves."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Next steps",
+          "style": {
+            "backgroundColor": "white",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "10px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "padding": "28px",
+            "position": "relative",
+            "borderRadius": "20px",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 600,
+                "lineHeight": "1.3",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "22px",
+                "color": "var(--color-brand)",
+                "letterSpacing": "-0.11px",
+                "whiteSpace": "nowrap"
+              },
+              "children": [
+                "Next steps"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Automated reminders for missing data"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Export-ready reports for investors"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Usability testing with portfolio companies"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

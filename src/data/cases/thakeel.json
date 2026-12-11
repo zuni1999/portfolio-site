@@ -1,0 +1,3308 @@
+{
+  "slug": "thakeel",
+  "title": "Thakeel Al-Arabia",
+  "sections": [
+    {
+      "tag": "div",
+      "name": "Case header",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "28px",
+        "alignItems": "center",
+        "overflow": "clip",
+        "paddingBottom": "48px",
+        "paddingTop": "56px",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-script)",
+            "lineHeight": "1.4",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "14px",
+            "color": "var(--color-secondary)",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Case study · Heavy-equipment marketplace"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 500,
+            "lineHeight": "0",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "64px",
+            "color": "var(--color-text)",
+            "textAlign": "center",
+            "letterSpacing": "-1.92px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "lineHeight": "1.05",
+                "marginBottom": 0
+              },
+              "children": [
+                "Thakeel Al-Arabia —"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "lineHeight": "1.05"
+              },
+              "children": [
+                "Heavy Equipment Marketplace"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Meta",
+          "style": {
+            "overflowWrap": "break-word",
+            "borderColor": "var(--color-border)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
+            "alignContent": "stretch",
+            "display": "flex",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "paddingTop": "20px",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Market",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "MARKET"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "Saudi Arabia & GCC"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Platform",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "PLATFORM"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "Web + Mobile app"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Year",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "YEAR"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "2026"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "My role",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "6px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "12px",
+                    "color": "var(--color-muted)",
+                    "letterSpacing": "0.48px"
+                  },
+                  "children": [
+                    "MY ROLE"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.5",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-text)"
+                  },
+                  "children": [
+                    "UI/UX Designer"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Hero visual",
+          "style": {
+            "backgroundColor": "var(--color-subtle)",
+            "height": "600px",
+            "overflow": "clip",
+            "position": "relative",
+            "borderRadius": "28px",
+            "flexShrink": 0,
+            "width": "1312px"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Mockup / Browser",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "white",
+                "borderWidth": "1.056px",
+                "borderColor": "var(--color-border)",
+                "borderStyle": "solid",
+                "height": "496.111px",
+                "left": "110px",
+                "overflow": "clip",
+                "borderRadius": "14.778px",
+                "boxShadow": "0px 25.333px 59.111px 0px #00000024",
+                "top": "60px",
+                "width": "760px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Toolbar",
+                  "style": {
+                    "position": "absolute",
+                    "height": "35.889px",
+                    "left": "-1.06px",
+                    "top": "-1.06px",
+                    "width": "760px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "display": "block",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/656e3bfa7e3b748b.svg"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "460.222px",
+                    "left": "-1.06px",
+                    "top": "34.83px",
+                    "width": "760px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "767.89%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/4d5051f15e536b95.png"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "860px",
+                "borderRadius": "33.25px",
+                "top": "90px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/873347475b07f142.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 21px 21px #0000002e)",
+                "height": "437.5px",
+                "left": "1040px",
+                "borderRadius": "33.25px",
+                "top": "40px",
+                "width": "210px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "423.5px",
+                    "left": "7px",
+                    "borderRadius": "27.125px",
+                    "top": "7px",
+                    "width": "196px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "27.125px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/ac8c18e554e93b35.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "17.5px",
+                    "left": "73.5px",
+                    "borderRadius": "10.5px",
+                    "top": "15.75px",
+                    "width": "63px"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Overview",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Overview body",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "64px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Left",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "20px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Section title",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "gap": "8px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "fontFamily": "var(--font-script)",
+                        "lineHeight": "1.4",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "var(--color-secondary)"
+                      },
+                      "children": [
+                        "The project itself :"
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.1",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "48px",
+                        "color": "var(--color-text)",
+                        "letterSpacing": "-0.96px"
+                      },
+                      "children": [
+                        "Project Overview"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Thakeel Al-Arabia is a marketplace where businesses can rent, buy and list heavy equipment, sell spare parts and hire certified operators across the GCC. I designed the responsive website, the mobile app for operators and owners, and the bilingual pitch deck."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Cards",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "16px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "position": "relative"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Row",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "gap": "16px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "Problem",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Problem"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "Finding the right equipment or a verified operator meant phone calls, WhatsApp groups and unclear pricing, with no single trusted place to compare options."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "name": "Goal",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Goal"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "Create a clear, trustworthy marketplace that makes listing, comparing and booking equipment and operators quick, in both English and Arabic."
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Row",
+                  "style": {
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "gap": "16px",
+                    "alignItems": "flex-start",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "My role",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "My role"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content"
+                          },
+                          "children": [
+                            "UI/UX designer for web and mobile: flows, wireframes, high-fidelity UI and the company pitch deck."
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "name": "Responsibilities",
+                      "style": {
+                        "backgroundColor": "var(--color-subtle)",
+                        "alignContent": "stretch",
+                        "display": "flex",
+                        "flex": "1 0 0",
+                        "flexDirection": "column",
+                        "gap": "10px",
+                        "alignItems": "flex-start",
+                        "minWidth": 1,
+                        "overflow": "clip",
+                        "padding": "28px",
+                        "position": "relative",
+                        "borderRadius": "20px"
+                      },
+                      "children": [
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 600,
+                            "lineHeight": "1.3",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "22px",
+                            "color": "var(--color-brand)",
+                            "letterSpacing": "-0.11px",
+                            "whiteSpace": "nowrap"
+                          },
+                          "children": [
+                            "Responsibilities"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Marketplace & booking user flows"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Responsive website (EN / AR)"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Mobile app for owners & operators"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Business dashboard & listings management"
+                          ]
+                        },
+                        {
+                          "tag": "p",
+                          "name": "",
+                          "style": {
+                            "fontFamily": "var(--font-body)",
+                            "fontWeight": 400,
+                            "lineHeight": "1.6",
+                            "minWidth": "100%",
+                            "position": "relative",
+                            "flexShrink": 0,
+                            "fontSize": "16px",
+                            "color": "var(--color-secondary)",
+                            "width": "min-content",
+                            "whiteSpace": "pre-wrap"
+                          },
+                          "children": [
+                            "•  Pitch deck design in English & Arabic"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Process",
+      "style": {
+        "backgroundColor": "var(--color-subtle)",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "How I approached it :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Research & Structure"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 400,
+            "lineHeight": "1.55",
+            "minWidth": "100%",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "19px",
+            "color": "var(--color-secondary)",
+            "width": "min-content"
+          },
+          "children": [
+            "I reviewed how equipment is rented in the GCC today, mapped the needs of renters, owners and operators, and designed the marketplace structure before moving to wireframes and UI."
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Pain points"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Pain points",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Scattered supply",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "01"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Scattered supply"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Equipment and operators were spread across informal channels."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Low trust",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "02"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Low trust"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Buyers couldn’t easily verify operators, documents or prices."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Slow listing",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.15",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "34px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.51px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "03"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Slow listing"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Owners needed a faster way to list equipment and manage rentals."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "User types"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "User types",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Renters & buyers",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "R"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Renters & buyers"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Search, compare and book equipment or operators."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Equipment owners",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "E"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Equipment owners"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "List equipment, spare parts and manage rentals."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Operators",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Avatar",
+                  "style": {
+                    "backgroundColor": "#fce8ee",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "44px",
+                    "height": "44px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 600,
+                        "lineHeight": "1.3",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "22px",
+                        "color": "var(--color-brand)",
+                        "letterSpacing": "-0.11px",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "O"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-text)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Operators"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.6",
+                    "minWidth": "100%",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "16px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Build a verified profile and receive job requests."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Design process"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Steps",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "12px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "gap": "12px",
+                "alignItems": "center",
+                "minWidth": 1,
+                "overflow": "clip",
+                "paddingLeft": "10px",
+                "paddingRight": "18px",
+                "paddingTop": "10px",
+                "paddingBottom": "10px",
+                "position": "relative",
+                "borderRadius": "100px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "30px",
+                    "height": "30px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Market research"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "gap": "12px",
+                "alignItems": "center",
+                "minWidth": 1,
+                "overflow": "clip",
+                "paddingLeft": "10px",
+                "paddingRight": "18px",
+                "paddingTop": "10px",
+                "paddingBottom": "10px",
+                "position": "relative",
+                "borderRadius": "100px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "30px",
+                    "height": "30px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "2"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "User flows & IA"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "gap": "12px",
+                "alignItems": "center",
+                "minWidth": 1,
+                "overflow": "clip",
+                "paddingLeft": "10px",
+                "paddingRight": "18px",
+                "paddingTop": "10px",
+                "paddingBottom": "10px",
+                "position": "relative",
+                "borderRadius": "100px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "30px",
+                    "height": "30px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "3"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Wireframes"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "gap": "12px",
+                "alignItems": "center",
+                "minWidth": 1,
+                "overflow": "clip",
+                "paddingLeft": "10px",
+                "paddingRight": "18px",
+                "paddingTop": "10px",
+                "paddingBottom": "10px",
+                "position": "relative",
+                "borderRadius": "100px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "30px",
+                    "height": "30px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "4"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-text)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Web & mobile UI"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Step",
+              "style": {
+                "backgroundColor": "#111114",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "gap": "12px",
+                "alignItems": "center",
+                "minWidth": 1,
+                "overflow": "clip",
+                "paddingLeft": "10px",
+                "paddingRight": "18px",
+                "paddingTop": "10px",
+                "paddingBottom": "10px",
+                "position": "relative",
+                "borderRadius": "100px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "n",
+                  "style": {
+                    "backgroundColor": "var(--color-brand)",
+                    "alignContent": "stretch",
+                    "display": "flex",
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                    "overflow": "clip",
+                    "position": "relative",
+                    "borderRadius": "100px",
+                    "flexShrink": 0,
+                    "width": "30px",
+                    "height": "30px"
+                  },
+                  "children": [
+                    {
+                      "tag": "p",
+                      "name": "",
+                      "style": {
+                        "overflowWrap": "break-word",
+                        "fontFamily": "var(--font-body)",
+                        "fontWeight": 500,
+                        "lineHeight": "1.45",
+                        "fontStyle": "normal",
+                        "position": "relative",
+                        "flexShrink": 0,
+                        "fontSize": "14px",
+                        "color": "white",
+                        "whiteSpace": "nowrap"
+                      },
+                      "children": [
+                        "5"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "white",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Deck & handoff"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Design",
+      "style": {
+        "backgroundColor": "white",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "overflowWrap": "break-word",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "fontStyle": "normal",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "The clear version :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Final Design"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 400,
+            "lineHeight": "1.55",
+            "minWidth": "100%",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "19px",
+            "color": "var(--color-secondary)",
+            "width": "min-content"
+          },
+          "children": [
+            "A warm, earthy visual language inspired by construction sites, with clear cards, strong filters and a consistent component set shared between the website and the mobile app."
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Gallery",
+          "style": {
+            "alignContent": "flex-start",
+            "display": "flex",
+            "flexWrap": "wrap",
+            "gap": "40px 24px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Shot / Business profile & equipment storefront",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "1312px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "760px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "1312px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "323.17%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/9b418946032a432d.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Business profile & equipment storefront"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Equipment grid with filters",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "460px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "275.38%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/792e0e0c4b16a88a.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Equipment grid with filters"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Equipment details & booking",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "460px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "275.38%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/282fc279c81fb0ba.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Equipment details & booking"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / Business dashboard",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "460px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "115.92%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/10af1da156b10ccc.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Business dashboard"
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Shot / My listings management",
+              "style": {
+                "alignContent": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "gap": "14px",
+                "alignItems": "flex-start",
+                "overflow": "clip",
+                "position": "relative",
+                "flexShrink": 0,
+                "width": "644px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Image",
+                  "style": {
+                    "borderWidth": 1,
+                    "borderColor": "var(--color-border)",
+                    "borderStyle": "solid",
+                    "height": "460px",
+                    "position": "relative",
+                    "borderRadius": "18px",
+                    "flexShrink": 0,
+                    "width": "644px"
+                  },
+                  "children": [
+                    {
+                      "tag": "div",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "overflow": "hidden",
+                        "pointerEvents": "none",
+                        "borderRadius": "18px"
+                      },
+                      "children": [
+                        {
+                          "tag": "img",
+                          "name": "",
+                          "style": {
+                            "position": "absolute",
+                            "height": "104.16%",
+                            "left": 0,
+                            "maxWidth": "none",
+                            "top": 0,
+                            "width": "100%"
+                          },
+                          "children": [],
+                          "src": "/assets/b2cfc28fd51cccd9.png"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "overflowWrap": "break-word",
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 500,
+                    "lineHeight": "1.45",
+                    "fontStyle": "normal",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "14px",
+                    "color": "var(--color-secondary)",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "My listings management"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Mobile app"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Mobile screens",
+          "style": {
+            "backgroundColor": "var(--color-subtle)",
+            "height": "560px",
+            "overflow": "clip",
+            "position": "relative",
+            "borderRadius": "28px",
+            "flexShrink": 0,
+            "width": "1312px"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 22px 22px #0000002e)",
+                "height": "458.333px",
+                "left": "56px",
+                "borderRadius": "34.833px",
+                "top": "110px",
+                "width": "220px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "443.667px",
+                    "left": "7.33px",
+                    "borderRadius": "28.417px",
+                    "top": "7.33px",
+                    "width": "205.333px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "28.417px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/873347475b07f142.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "18.333px",
+                    "left": "77px",
+                    "borderRadius": "11px",
+                    "top": "16.5px",
+                    "width": "66px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 22px 22px #0000002e)",
+                "height": "458.333px",
+                "left": "302px",
+                "borderRadius": "34.833px",
+                "top": "60px",
+                "width": "220px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "443.667px",
+                    "left": "7.33px",
+                    "borderRadius": "28.417px",
+                    "top": "7.33px",
+                    "width": "205.333px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "28.417px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/ac8c18e554e93b35.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "18.333px",
+                    "left": "77px",
+                    "borderRadius": "11px",
+                    "top": "16.5px",
+                    "width": "66px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 22px 22px #0000002e)",
+                "height": "458.333px",
+                "left": "548px",
+                "borderRadius": "34.833px",
+                "top": "110px",
+                "width": "220px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "443.667px",
+                    "left": "7.33px",
+                    "borderRadius": "28.417px",
+                    "top": "7.33px",
+                    "width": "205.333px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "28.417px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/41a1c6dcd5b73600.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "18.333px",
+                    "left": "77px",
+                    "borderRadius": "11px",
+                    "top": "16.5px",
+                    "width": "66px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 22px 22px #0000002e)",
+                "height": "458.333px",
+                "left": "794px",
+                "borderRadius": "34.833px",
+                "top": "60px",
+                "width": "220px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "443.667px",
+                    "left": "7.33px",
+                    "borderRadius": "28.417px",
+                    "top": "7.33px",
+                    "width": "205.333px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "28.417px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/8586c4fe233e8a43.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "18.333px",
+                    "left": "77px",
+                    "borderRadius": "11px",
+                    "top": "16.5px",
+                    "width": "66px"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "Mockup / Phone",
+              "style": {
+                "position": "absolute",
+                "backgroundColor": "#121214",
+                "filter": "drop-shadow(0px 22px 22px #0000002e)",
+                "height": "458.333px",
+                "left": "1040px",
+                "borderRadius": "34.833px",
+                "top": "110px",
+                "width": "220px"
+              },
+              "children": [
+                {
+                  "tag": "div",
+                  "name": "Screen",
+                  "style": {
+                    "position": "absolute",
+                    "height": "443.667px",
+                    "left": "7.33px",
+                    "borderRadius": "28.417px",
+                    "top": "7.33px",
+                    "width": "205.333px"
+                  },
+                  "children": [
+                    {
+                      "tag": "img",
+                      "name": "",
+                      "style": {
+                        "position": "absolute",
+                        "inset": 0,
+                        "maxWidth": "none",
+                        "objectFit": "cover",
+                        "pointerEvents": "none",
+                        "borderRadius": "28.417px",
+                        "width": "100%",
+                        "height": "100%"
+                      },
+                      "children": [],
+                      "src": "/assets/adf9a904ffda0c79.png"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "name": "Dynamic island",
+                  "style": {
+                    "position": "absolute",
+                    "backgroundColor": "#000",
+                    "height": "18.333px",
+                    "left": "77px",
+                    "borderRadius": "11px",
+                    "top": "16.5px",
+                    "width": "66px"
+                  },
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "name": "",
+          "style": {
+            "overflowWrap": "break-word",
+            "fontFamily": "var(--font-body)",
+            "fontWeight": 600,
+            "lineHeight": "1.3",
+            "fontStyle": "normal",
+            "position": "relative",
+            "flexShrink": 0,
+            "fontSize": "22px",
+            "color": "var(--color-text)",
+            "letterSpacing": "-0.11px",
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            "Pitch deck (EN / AR)"
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Deck cover",
+          "style": {
+            "borderWidth": 1,
+            "borderColor": "var(--color-border)",
+            "borderStyle": "solid",
+            "height": "738px",
+            "position": "relative",
+            "borderRadius": "22px",
+            "flexShrink": 0,
+            "width": "1312px"
+          },
+          "children": [
+            {
+              "tag": "img",
+              "name": "",
+              "style": {
+                "position": "absolute",
+                "inset": 0,
+                "maxWidth": "none",
+                "objectFit": "cover",
+                "pointerEvents": "none",
+                "borderRadius": "22px",
+                "width": "100%",
+                "height": "100%"
+              },
+              "children": [],
+              "src": "/assets/2339454e8453e956.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "name": "Outcome",
+      "style": {
+        "overflowWrap": "break-word",
+        "backgroundColor": "var(--color-subtle)",
+        "alignContent": "stretch",
+        "display": "flex",
+        "flexDirection": "column",
+        "gap": "48px",
+        "alignItems": "flex-start",
+        "fontStyle": "normal",
+        "overflow": "clip",
+        "paddingLeft": "64px",
+        "paddingRight": "64px",
+        "paddingTop": "100px",
+        "paddingBottom": "100px",
+        "position": "relative",
+        "flexShrink": 0,
+        "width": "100%"
+      },
+      "children": [
+        {
+          "tag": "div",
+          "name": "Section title",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "8px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "whiteSpace": "nowrap"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-script)",
+                "lineHeight": "1.4",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "14px",
+                "color": "var(--color-secondary)"
+              },
+              "children": [
+                "What it changed :"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 500,
+                "lineHeight": "1.1",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "48px",
+                "color": "var(--color-text)",
+                "letterSpacing": "-0.96px"
+              },
+              "children": [
+                "Outcome"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Takeaways",
+          "style": {
+            "alignContent": "stretch",
+            "display": "flex",
+            "gap": "16px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "position": "relative",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Impact",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "Impact"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "One trusted place for the GCC equipment market: clearer listings, verified operator profiles and a simpler booking flow on web and mobile."
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "name": "What I learned",
+              "style": {
+                "backgroundColor": "white",
+                "alignContent": "stretch",
+                "display": "flex",
+                "flex": "1 0 0",
+                "flexDirection": "column",
+                "gap": "10px",
+                "alignItems": "flex-start",
+                "minWidth": 1,
+                "overflow": "clip",
+                "padding": "28px",
+                "position": "relative",
+                "borderRadius": "20px"
+              },
+              "children": [
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 600,
+                    "lineHeight": "1.3",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "22px",
+                    "color": "var(--color-brand)",
+                    "letterSpacing": "-0.11px",
+                    "whiteSpace": "nowrap"
+                  },
+                  "children": [
+                    "What I learned"
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "name": "",
+                  "style": {
+                    "fontFamily": "var(--font-body)",
+                    "fontWeight": 400,
+                    "lineHeight": "1.55",
+                    "minWidth": "100%",
+                    "position": "relative",
+                    "flexShrink": 0,
+                    "fontSize": "19px",
+                    "color": "var(--color-secondary)",
+                    "width": "min-content"
+                  },
+                  "children": [
+                    "Designing bilingual (LTR/RTL) layouts early keeps components flexible and saves a lot of rework later."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "name": "Next steps",
+          "style": {
+            "backgroundColor": "white",
+            "alignContent": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "gap": "10px",
+            "alignItems": "flex-start",
+            "overflow": "clip",
+            "padding": "28px",
+            "position": "relative",
+            "borderRadius": "20px",
+            "flexShrink": 0,
+            "width": "100%"
+          },
+          "children": [
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 600,
+                "lineHeight": "1.3",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "22px",
+                "color": "var(--color-brand)",
+                "letterSpacing": "-0.11px",
+                "whiteSpace": "nowrap"
+              },
+              "children": [
+                "Next steps"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Ratings & reviews for operators and owners"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Online payments and rental contracts"
+              ]
+            },
+            {
+              "tag": "p",
+              "name": "",
+              "style": {
+                "fontFamily": "var(--font-body)",
+                "fontWeight": 400,
+                "lineHeight": "1.6",
+                "minWidth": "100%",
+                "position": "relative",
+                "flexShrink": 0,
+                "fontSize": "16px",
+                "color": "var(--color-secondary)",
+                "width": "min-content",
+                "whiteSpace": "pre-wrap"
+              },
+              "children": [
+                "→  Usability testing with equipment owners"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+:root {
+  --color-page: #fff;
+  --color-subtle: #f4f4f6;
+  --color-text: #0b0b0f;
+  --color-secondary: #4d4d54;
+  --color-muted: #8a8a93;
+  --color-border: #e6e6ea;
+  --color-brand: #d92159;
+  --font-body: 'Inter', sans-serif;
+  --font-script: 'Rock Salt', cursive;
+  --page-gutter: 64px;
+}

@@ -1,0 +1,42 @@
+.case-navigation { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; padding: 8px 24px; }
+.case-navigation a { padding: 9px 18px; border-radius: 100px; background: var(--color-subtle); font-size: 14px; font-weight: 500; line-height: 1.45; transition: background .4s, color .4s; }
+.case-navigation a:hover, .case-navigation a[aria-current] { background: var(--color-text); color: white; }
+.case-node { border-width: 0; border-style: solid; margin: 0; }
+.case-artwork { position: relative; flex-shrink: 0; }
+.case-artwork img { display: block; }
+.case-section { scroll-margin-top: 24px; }
+.case-next { display: flex; align-items: center; justify-content: space-between; gap: 32px; background: #111114; color: white; padding: 56px 64px; }
+.case-next .script { color: #8a8a93; font-size: 14px; margin-bottom: 12px; }
+.case-next h2 { font-size: 48px; font-weight: 500; line-height: 1.1; letter-spacing: -.96px; }
+.case-next .button { flex-shrink: 0; }
+.case-message { padding: 100px 64px; min-height: 50vh; }
+.case-message h1 { margin-bottom: 32px; }
+@media (max-width: 999px) {
+  .case-study .case-section > section { padding: 64px 24px !important; gap: 32px !important; }
+  .case-study .case-node { min-width: 0 !important; max-width: 100%; white-space: normal !important; }
+  .case-study .case-artwork .case-node { max-width: none; }
+  .case-study .case-title { font-size: clamp(32px, 5.5vw, 56px) !important; letter-spacing: -.8px !important; }
+  .case-study h2.case-node { font-size: 36px !important; }
+  .case-study .case-row:not([data-layout="Meta"]):not([data-layout="Steps"]):not([data-layout="Gallery"]):not([data-layout="Step"]) { flex-direction: column; gap: 24px !important; align-items: stretch !important; }
+  .case-study .case-artwork .case-row { flex-direction: row !important; }
+  .case-study [data-layout="Meta"] { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px !important; }
+  .case-study [data-layout="Steps"] { flex-wrap: wrap; }
+  .case-study [data-layout="Gallery"] > .case-node { width: 100% !important; }
+  .case-study [data-layout="Section title"] { overflow: visible !important; }
+  .case-next { padding: 48px 24px; flex-wrap: wrap; }
+  .case-next h2 { font-size: 36px; }
+}
+@media (max-width: 480px) {
+  .case-navigation { padding-inline: 12px; gap: 6px; }
+  .case-navigation a { padding: 9px 12px; font-size: 12px; }
+  .case-study .case-section > section { padding: 48px 20px !important; }
+  .case-study h2.case-node { font-size: 32px !important; }
+}
+@media (max-width: 999px) {
+  .case-study .case-node[style*="width: min-content"] { width: 100% !important; }
+  .case-study [data-layout="Steps"] > .case-node { flex: 1 1 150px !important; }
+  .case-study [data-layout="Overview body"] > .case-node,
+  .case-study [data-layout="Pain points"] > .case-node,
+  .case-study [data-layout="User roles"] > .case-node,
+  .case-study [data-layout="Takeaways"] > .case-node { width: 100%; }
+}

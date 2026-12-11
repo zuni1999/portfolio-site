@@ -1,0 +1,24 @@
+/* Reference buttons roll their icon upward, with the replacement entering
+   from below. Keep the text and button position stationary. */
+.rolling-icon { position: relative; display: inline-block; flex: none; overflow: hidden; vertical-align: middle; }
+.rolling-icon img { position: absolute; inset: 0; width: 100%; height: 100%; transition: transform .4s cubic-bezier(.22, 1, .36, 1), opacity .4s; }
+.rolling-icon img:last-child { transform: translateY(130%); opacity: 0; }
+:is(.button, .floating-call):is(:hover, :focus-visible) .rolling-icon img:first-child { transform: translateY(-130%); opacity: 0; }
+:is(.button, .floating-call):is(:hover, :focus-visible) .rolling-icon img:last-child { transform: translateY(0); opacity: 1; }
+.button--primary:is(:hover, :focus-visible) { background: #ba073d; }
+.floating-call { transition: box-shadow .4s; }.floating-call:is(:hover, :focus-visible) { box-shadow: 0 3px 12px #00000024; }
+
+/* Keep the contact area and email on the same repeating grid as the hero. */
+.contact-section, .email-section, .site-footer {
+  background-image: url('/assets/hero-plus-grid.png');
+  background-repeat: repeat;
+  background-size: 104px 104px;
+}
+.contact-avatar { width: 120px; height: 50px; flex-shrink: 0; }
+.email-copy { display: block; width: 100%; text-align: left; }
+.email-copy > span { display: inline-block; white-space: nowrap; letter-spacing: -.04em; line-height: 1.15; }
+@media (max-width: 600px) {
+  .contact-avatar { width: 88px; height: 44px; }
+}
+.contact-section, .email-section, .site-footer { background-blend-mode: multiply; }
+.contact-avatar img { height: 100%; top: 0; object-fit: cover; object-position: 50% 35%; }
